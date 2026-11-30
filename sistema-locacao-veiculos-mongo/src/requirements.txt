@@ -1,0 +1,7 @@
+pymongo>=4.6.0
+pandas>=1.4.4
+numpy>=1.23.2
+
+# Drivers opcionais usados apenas na migração Oracle -> MongoDB (createCollectionsAndData.py)
+cx-Oracle==8.3.0; python_version < "3.11"
+oracledb>=2.0; python_version >= "3.11"
