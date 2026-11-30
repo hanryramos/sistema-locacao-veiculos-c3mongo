@@ -1,6 +1,6 @@
 # Entrega C3 — Desenvolvimento com Banco de Dados Não Relacional (MongoDB)
 
- **Disciplina:** Banco de Dados (2026/2)
+ **Disciplina:** Banco de Dados 2026/2
  **Professor:** Howard Roatti
  **Projeto:** Sistema de Locação de Veículos (adaptado da C2 para MongoDB)
 
