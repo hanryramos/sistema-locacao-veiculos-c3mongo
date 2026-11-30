@@ -11,7 +11,7 @@
  **Gustavo Reserva dos Santos:** Adaptação da controladora de clientes (`src/controller/controller_cliente.py`) para MongoDB utilizando `pymongo`, incluindo validações de CPF único, operações CRUD e verificação de integridade referencial na exclusão.
  **Davi Nicolini Seschini:** Adaptação da controladora de veículos (`src/controller/controller_veiculo.py`) para MongoDB, implementando validação de placa única, operações CRUD e controle de exclusão em cascata de locações vinculadas.
  **Hugo Gonçalves Rigo:** Adaptação da controladora de locações (`src/controller/controller_locacao.py`) para MongoDB, com cadastro, atualização, remoção e listagem utilizando junção (`$lookup`) entre locações, clientes e veículos.
- **Marcus [Sobrenome]:** Adaptação dos relatórios com Aggregation Pipeline (`$group` para sumarização de arrecadação por modelo e `$lookup` para junção detalhada em `src/reports/relatorios.py`), além dos menus (`src/utils/config.py`) e da tela inicial com contagem de documentos (`src/utils/splash_screen.py`).
+ **Marcus Morais:** Adaptação dos relatórios com Aggregation Pipeline (`$group` para sumarização de arrecadação por modelo e `$lookup` para junção detalhada em `src/reports/relatorios.py`), além dos menus (`src/utils/config.py`) e da tela inicial com contagem de documentos (`src/utils/splash_screen.py`).
 
 ## Observação sobre o Repositório
 
